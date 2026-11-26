@@ -1,0 +1,1 @@
+See BUILD_GUIDE.md → Option B. The GitHub Actions workflow is already included at .github/workflows/build.yml. Upload the contents of this VRTUAL folder to the root of an empty GitHub repository, preserving .github/workflows/build.yml, then open Actions and run 'Build V.R.T.U.A.L. Android APK'. Download the VRTUAL-debug-apk artifact.

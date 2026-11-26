@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D1117"
+    android:fillViewport="true"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="V.R.T.U.A.L."
+            android:textColor="#58A6FF"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="Voice Relay &amp; Text Utility for Active Live-streams — by VRtualMilitia"
+            android:textColor="#8B949E"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:background="#161B22"
+            android:padding="14dp"
+            android:text="Status: Idle (configure channels below and press Start)"
+            android:textColor="#3FB950"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnToggleService"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:layout_marginEnd="10dp"
+                android:layout_weight="1"
+                android:backgroundTint="#238636"
+                android:text="START CHAT SERVICE"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnTestAlert"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:layout_weight="1"
+                android:backgroundTint="#1F6FEB"
+                android:text="TEST ALERT &amp; TTS"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="OUTPUT &amp; HANDS-FREE CONTROLS"
+            android:textColor="#F0F6FC"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <Switch
+            android:id="@+id/swNotifications"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:checked="true"
+            android:text="Quest pop-up notifications"
+            android:textColor="#C9D1D9" />
+
+        <Switch
+            android:id="@+id/swTts"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:checked="true"
+            android:text="Background text-to-speech voice reader"
+            android:textColor="#C9D1D9" />
+
+        <Switch
+            android:id="@+id/swSpamFilter"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:checked="true"
+            android:text="TTS anti-spam filter (URLs, repeated text, length)"
+            android:textColor="#C9D1D9" />
+
+        <Switch
+            android:id="@+id/swStreamTimer"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:checked="true"
+            android:text="30-minute stream reminders and low-battery alerts"
+            android:textColor="#C9D1D9" />
+
+        <Switch
+            android:id="@+id/swVoiceCommands"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:checked="false"
+            android:text="Offline voice commands"
+            android:textColor="#C9D1D9" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="Voice commands use the microphone continuously. Keep this off if BeamXR or in-game voice chat needs the mic."
+            android:textColor="#D29922"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/tvCooldownLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Per-user TTS cooldown: 5s"
+            android:textColor="#C9D1D9" />
+
+        <SeekBar
+            android:id="@+id/sbCooldown"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:max="30"
+            android:progress="5" />
+
+        <TextView
+            android:id="@+id/tvRateLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TTS speed: 1.05x"
+            android:textColor="#C9D1D9" />
+
+        <SeekBar
+            android:id="@+id/sbRate"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:max="150"
+            android:progress="55" />
+
+        <TextView
+            android:id="@+id/tvPitchLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TTS pitch: 1.00x"
+            android:textColor="#C9D1D9" />
+
+        <SeekBar
+            android:id="@+id/sbPitch"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginBottom="18dp"
+            android:max="150"
+            android:progress="50" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1. TWITCH LIVE CHAT"
+            android:textColor="#A371F7"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <Switch
+            android:id="@+id/swTwitch"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:checked="true"
+            android:text="Enable Twitch chat"
+            android:textColor="#C9D1D9" />
+
+        <EditText
+            android:id="@+id/etTwitchChannel"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginBottom="16dp"
+            android:background="#161B22"
+            android:hint="Twitch channel name (without #)"
+            android:inputType="text"
+            android:padding="12dp"
+            android:text="vrtualmilitia"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#6E7681" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2. YOUTUBE LIVE CHAT"
+            android:textColor="#F85149"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <Switch
+            android:id="@+id/swYouTube"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:checked="false"
+            android:text="Enable YouTube live chat"
+            android:textColor="#C9D1D9" />
+
+        <EditText
+            android:id="@+id/etYouTubeVideoId"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginBottom="8dp"
+            android:background="#161B22"
+            android:hint="YouTube live URL or 11-character video ID"
+            android:inputType="textUri"
+            android:padding="12dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#6E7681" />
+
+        <EditText
+            android:id="@+id/etYouTubeApiKey"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginBottom="16dp"
+            android:background="#161B22"
+            android:hint="YouTube Data API v3 key"
+            android:inputType="textPassword"
+            android:padding="12dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#6E7681" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="3. TIKTOK LIVE CHAT (WEBSOCKET BRIDGE)"
+            android:textColor="#56D4DD"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <Switch
+            android:id="@+id/swTikTok"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:checked="false"
+            android:text="Enable TikTok bridge"
+            android:textColor="#C9D1D9" />
+
+        <EditText
+            android:id="@+id/etTikTokUser"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginBottom="8dp"
+            android:background="#161B22"
+            android:hint="TikTok username (without @)"
+            android:inputType="text"
+            android:padding="12dp"
+            android:text="vrtualmilitia"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#6E7681" />
+
+        <EditText
+            android:id="@+id/etTikTokWsUrl"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginBottom="20dp"
+            android:background="#161B22"
+            android:hint="WebSocket bridge URL (wss://...)"
+            android:inputType="textUri"
+            android:padding="12dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#6E7681" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:text="Setup notes: Twitch uses anonymous IRC. YouTube requires a Google Cloud API key with YouTube Data API v3 enabled. TikTok requires a compatible third-party WebSocket bridge; V.R.T.U.A.L. does not create that bridge."
+            android:textColor="#8B949E"
+            android:textSize="12sp" />
+    </LinearLayout>
+</ScrollView>
